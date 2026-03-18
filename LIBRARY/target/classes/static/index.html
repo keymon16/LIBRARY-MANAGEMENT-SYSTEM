@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System - Modern Library Intelligence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="landing-page">
+
+    <!-- Floating Background Orbs -->
+    <div class="orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+    </div>
+
+    <!-- ─── NAVIGATION BAR ───────────────────────────────────────── -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="brand" style="display:flex;align-items:center;gap:10px;">
+                <!-- Inline SVG book icon - no FA dependency -->
+                <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#2563eb,#7c3aed);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </div>
+                <span style="font-size:1rem;font-weight:800;letter-spacing:-0.5px;color:var(--text-main);">Library MS</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About</a>
+                <button class="btn secondary-nav-btn" onclick="openAuthModal('login')">Log In</button>
+                <button class="btn primary-btn sm-btn" onclick="openAuthModal('register')">Get Started</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ─── HERO SECTION ─────────────────────────────────────────── -->
+    <main>
+        <section class="hero container">
+            <div class="hero-text animate-fade-in delay-1">
+                <div class="pill-badge">v2.0 Now Live ✨</div>
+                <h1>The Modern Platform for <span class="text-gradient">Library Management</span></h1>
+                <p>Manage your entire catalog, automate loans, and empower your readers with a beautifully designed, lightning-fast digital library platform.</p>
+                <div class="hero-ctas">
+                    <button class="btn primary-btn lg-btn" onclick="openAuthModal('register')">
+                        Start for Free &nbsp;→
+                    </button>
+                    <a href="#features" class="btn secondary-btn lg-btn">
+                        Explore Features
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><strong>10k+</strong> Books Managed</div>
+                    <div class="stat"><strong>500+</strong> Active Users</div>
+                    <div class="stat"><strong>99.9%</strong> Uptime</div>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-in delay-3">
+                <!-- Abstract 3D Library Representation -->
+                <div class="mockup-card glass-panel mockup-1">
+                    <div class="mockup-header"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+                    <div class="mockup-body">
+                        <div class="skeleton-line" style="width:40%"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line" style="width:70%"></div>
+                        <div class="mockup-chart">
+                            <div class="bar h-60"></div><div class="bar h-100"></div><div class="bar h-40"></div><div class="bar h-80"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mockup-card glass-panel mockup-2">
+                    <div class="mockup-book-cover indigo-grad"><i class="fa-solid fa-journal-whills"></i></div>
+                    <div class="mockup-book-info">
+                        <div class="skeleton-line" style="width:80%"></div>
+                        <div class="skeleton-line" style="width:50%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── FEATURES SECTION ───────────────────────────────────── -->
+        <section id="features" class="features-section container">
+            <div class="section-heading text-center animate-fade-in delay-1">
+                <h2>Everything you need to <span class="text-gradient">scale</span></h2>
+                <p>Powerful tools designed for both administrators and casual readers.</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card glass-card animate-fade-in delay-2">
+                    <div class="feature-icon bg-indigo"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3>Smart Cataloging</h3>
+                    <p>Instantly search thousands of books with our debounced, zero-lag live filtering engine.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card glass-card animate-fade-in delay-3">
+                    <div class="feature-icon bg-pink"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Role-Based Access</h3>
+                    <p>Military-grade Spring Security separating Admin controls from standard reading access.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card glass-card animate-fade-in delay-4">
+                    <div class="feature-icon bg-cyan"><i class="fa-solid fa-bolt-lightning"></i></div>
+                    <h3>Lightning Fast</h3>
+                    <p>Built on a modern Java Spring Boot core with an optimized Vanilla JS frontend.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card glass-card animate-fade-in delay-5">
+                    <div class="feature-icon bg-emerald"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Real-time Analytics</h3>
+                    <p>Track global loan statuses, inventory health, and active readers in a beautiful dashboard.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ─── CTA BANNER ─────────────────────────────────────────── -->
+        <section class="cta-banner container animate-fade-in delay-2">
+            <div class="glass-panel cta-box">
+                <h2>Ready to transform your library?</h2>
+                <p>Join hundreds of modern institutions using Lumina today.</p>
+                <button class="btn primary-btn lg-btn" onclick="openAuthModal('register')">Create an Account &nbsp;→</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- ─── FOOTER ───────────────────────────────────────────────── -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;margin-bottom:8px;"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <strong style="margin-left:8px;color:var(--primary);">Library MS</strong>
+                <p>The premium standard for digital library management.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-col">
+                    <h4>Product</h4>
+                    <a href="#">Features</a><a href="#">Security</a><a href="#">Pricing</a>
+                </div>
+                <div class="link-col">
+                    <h4>Company</h4>
+                    <a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Library Management System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ════════════════════════════════════════════════════════════ -->
+    <!-- AUTH MODAL OVERLAY -->
+    <!-- ════════════════════════════════════════════════════════════ -->
+    <div id="auth-modal-overlay" class="modal-overlay hidden" onclick="closeAuthModal(event)">
+        <div class="auth-wrapper glass-panel modal-content" onclick="event.stopPropagation()">
+            <button class="close-modal-btn" onclick="closeAuthModal(true)" style="font-family:sans-serif;font-size:1.1rem;">×</button>
+            
+            <div class="brand text-center">
+                <!-- Gradient book icon (no FA dependency) -->
+                <div style="width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,#6366f1,#8b5cf6);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;box-shadow:0 8px 24px rgba(99,102,241,0.45);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </div>
+                <h2 style="font-size:1.9rem;">Library MS</h2>
+            </div>
+    
+            <!-- Login Form -->
+            <div class="form-container active" id="login-form-container">
+                <h3 style="text-align:center; margin-bottom:24px;">Welcome Back</h3>
+                <form id="login-form">
+                    <div class="input-group">
+                        <!-- User icon SVG -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#6b7280;pointer-events:none;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        <input type="text" id="login-username" placeholder="Username" required>
+                    </div>
+                    <div class="input-group">
+                        <!-- Lock icon SVG -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#6b7280;pointer-events:none;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        <input type="password" id="login-password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn primary-btn" id="login-btn" style="width:100%;margin-top:8px;">
+                        Sign In &nbsp;→
+                    </button>
+                </form>
+                <p class="switch-form">New to Library MS? <a href="#" onclick="switchAuthForm('register')">Create an account</a></p>
+            </div>
+    
+            <!-- Registration Form -->
+            <div class="form-container hidden" id="register-form-container">
+                <h3 style="text-align:center; margin-bottom:24px;">Create Account</h3>
+                <form id="register-form">
+                    <div class="input-group">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#6b7280;pointer-events:none;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        <input type="text" id="reg-username" placeholder="Username" required minlength="3">
+                    </div>
+                    <div class="input-group">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#6b7280;pointer-events:none;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        <input type="password" id="reg-password" placeholder="Password (min. 6 chars)" required minlength="6">
+                    </div>
+                    <div class="role-selector">
+                        <label><input type="radio" name="role" value="user" checked> Reader</label>
+                        <label><input type="radio" name="role" value="admin"> Librarian (Admin)</label>
+                    </div>
+                    <button type="submit" class="btn primary-btn" id="reg-btn" style="width:100%;margin-top:8px;">
+                        Create Account &nbsp;→
+                    </button>
+                </form>
+                <p class="switch-form">Already have an account? <a href="#" onclick="switchAuthForm('login')">Sign in</a></p>
+            </div>
+            
+            <!-- Toast Notification -->
+            <div id="toast" class="toast hidden"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Modal Logic embedded to guarantee immediate UI paint
+        function openAuthModal(type) {
+            document.getElementById('auth-modal-overlay').classList.remove('hidden');
+            setTimeout(() => document.getElementById('auth-modal-overlay').classList.add('show'), 10);
+            switchAuthForm(type);
+        }
+        function closeAuthModal(force = false) {
+            if (force === true || event.target.id === 'auth-modal-overlay') {
+                document.getElementById('auth-modal-overlay').classList.remove('show');
+                setTimeout(() => document.getElementById('auth-modal-overlay').classList.add('hidden'), 300);
+            }
+        }
+        function switchAuthForm(type) {
+            const login = document.getElementById('login-form-container');
+            const reg = document.getElementById('register-form-container');
+            if (type === 'login') {
+                login.classList.remove('hidden'); login.classList.add('active');
+                reg.classList.remove('active'); reg.classList.add('hidden');
+            } else {
+                reg.classList.remove('hidden'); reg.classList.add('active');
+                login.classList.remove('active'); login.classList.add('hidden');
+            }
+        }
+    </script>
+    <script src="js/app.js"></script>
+</body>
+</html>
